@@ -8,7 +8,7 @@
 * SDA to SDA on arduino
 * INT to pin 2 on Uno (must be an interrupt pin, defined in software)
 
-Assuming the pins are the same "L" shaped ones used when writing the code, the pins insert DOWNWARDS for correct readings. If changing pins or orientation update software. This will involve mapping X, Y, Z to yaw, pitch, roll, surge, sway correctly and potentially changing signs in certain parts (this is marked by //////////// in the code).
+Assuming the pins are the same "L" shaped ones used when writing the code, the pins insert DOWNWARDS for correct readings. If changing pins or orientation update software. This will involve mapping X, Y, Z to yaw, pitch, roll, surge, sway correctly and potentially changing signs in certain parts (this is marked by "//////////// CODE THAT FOLLOWS MAY NEED CHANGING IF ORIENTATION IS CHANGED OR WRONG" in the code).
 
 ## Software setup
 
